@@ -1,0 +1,6 @@
+PASS exact adjoint, clock, threshold, reserve, ordered-angle and meeting identities
+PASS rational switching and monotonicity margins, Lipschitz and curvature sums
+PASS 144 scheduled drives including threshold, long budgets, critical and strong damping
+Maximum forward versus adjoint discrepancy < 1e-10
+PASS 40 physical finite-difference checks of the scalar derivative
+PASS interior switch and certified benchmark interval

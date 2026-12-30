@@ -1,0 +1,8 @@
+p=1/3  gamma=1/10  kappa=1/100  T=g=1
+Exchange interval 0.8909739812645 0.8909739812646
+Optimal parity interval 0.8910049648266 0.8910049649188
+Improvement interval 0.0000309835620 0.0000309836542
+Number of intervals 2293 evaluations 1148
+Forward duration numerators over 10^25 5512095195799084192843978 2253810503186240264400896 2234094301014675542755126
+Even strengths 0,+1,-1. Odd strength +1 throughout.
+PASS. Absolute optimality error at most 1/10^10.
